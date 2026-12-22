@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Baritone: a client-side Minecraft pathfinding bot (this is a fork; branch `1.21.4` targets Minecraft 1.21.4, Java 21, mod version 1.13.1). Users control it with chat commands (`#goto 1000 500`, `#mine diamond_ore`, `#stop`, `#elytra`); see `USAGE.md`, `FEATURES.md`, `SETUP.md`.
+Baritone: a client-side Minecraft pathfinding bot (this is a fork; branch `26.3` targets Minecraft 26.3, Java 25, mod version 1.20.0; it tracks upstream `cabaletta/baritone` branch `26.3`, and the old `1.21.4` branch is kept). Users control it with chat commands (`#goto 1000 500`, `#mine diamond_ore`, `#stop`, `#elytra`); see `USAGE.md`, `FEATURES.md`, `SETUP.md`.
 
 ## Commands
 
@@ -16,11 +16,11 @@ Baritone: a client-side Minecraft pathfinding bot (this is a fork; branch `1.21.
 ./gradlew javadoc        # API javadoc; -Xwerror, so javadoc errors in src/api fail it
 ```
 
-- CI (`.github/workflows/`) runs `./gradlew build -Pmod_version=...` and `./gradlew test` on JDK 21.
+- CI (`.github/workflows/`) runs `./gradlew build -Pmod_version=...` and `./gradlew test` on JDK 25.
 - There is no lint/formatter task.
 - The version is detected from `git describe`; if no `v*` tag is reachable it falls back to `mod_version` in `gradle.properties`.
 - `src/test/java/baritone/process/elytra/pathfinder/Bench.java` is a manual benchmark (run by hand with `java -cp`), not a test.
-- The Gradle plugin is **unimined** (Mojang mappings + Parchment). Root `unimined.minecraft { runs.off = true }`: no dev-client run configs exist, so changes cannot be launched from Gradle here.
+- The Gradle plugin is **unimined** (Mojang mappings). Root `unimined.minecraft { runs.off = true }`: no dev-client run configs exist, so changes cannot be launched from Gradle here.
 
 ## Build layout
 
