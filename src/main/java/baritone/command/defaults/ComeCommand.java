@@ -55,8 +55,6 @@ public class ComeCommand extends Command {
         return Arrays.asList(
                 "The come command tells Baritone to head towards your camera.",
                 "",
-                "This can be useful in hacked clients where freecam doesn't move your player position.",
-                "",
                 "Usage:",
                 "> come"
         );

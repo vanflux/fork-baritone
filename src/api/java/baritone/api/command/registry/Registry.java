@@ -26,7 +26,7 @@ import java.util.stream.StreamSupport;
  * This registry class allows for registration and unregistration of a certain type. This is mainly designed for use by
  * event handlers where newly registered ones are encountered first during iteration and can therefore override older
  * ones. In Baritone, this is used for commands and argument parsers so that mods and addons can extend Baritone's
- * functionality without resorting to hacks, wrappers, or mixins.
+ * functionality without resorting to wrappers, or mixins.
  *
  * @param <V> The entry type that will be stored in this registry. This can be anything, really - preferably anything
  *            that works as a HashMap key, as that's what's used to keep track of which entries are registered or not.
